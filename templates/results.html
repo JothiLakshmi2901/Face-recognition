@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Matched Results</title>
+</head>
+<body>
+    <h2>Matched Faces</h2>
+    {% if matched_images %}
+        {% for img in matched_images %}
+            <div>
+                <p>{{ img }}</p>
+                <img src="/static/results/{{ img }}" width="150">
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No matched faces found.</p>
+    {% endif %}
+</body>
+</html>
